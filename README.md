@@ -18,7 +18,7 @@
 <br>
 
 ## 👨‍💻 NCL Fall 2026 Capture the flag Challenge:</h2>
-- **[NCL Overview](https://github.com/Loughton03/NCL Overview)**
+- **[NCL Overview](https://github.com/Loughton03/NCL-Overview)**
 
 
 <h2>👨‍💻 Information Technology Projects:</h2>
